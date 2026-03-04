@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&family=Fjalla+One&family=Meie+Script&family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.login-box{
+    width: 430px;
+    min-height: 380px;
+    /* border: 2px solid; */
+    margin: 30px auto 0;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px 1px #878484;
+    padding: 35px;
+    text-align: center;
+    line-height: 40px;
+
+}
+.login-box h1{
+    font-size: 36px;
+    font-family: "Roboto", sans-serif;
+}
+
+form > input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 20px 0;
+    font-size: 18px;
+    border: 1px solid gray;
+    outline: none;
+    box-shadow: 1px 1px 10px 1px #878484;
+}
+
+form > p{
+    display: flex;
+    justify-content: space-between;
+}
+
+button{
+    width: 100%;
+    padding: 15px 0;
+    font-size: 18px;
+    border: none;
+    background-color: #3881f6;
+    color: aliceblue;
+    
+}
+
